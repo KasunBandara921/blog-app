@@ -1,0 +1,14 @@
+{
+    "name": "banda/blog-app",
+    "description": "A simple blog app",
+    "type": "no",
+    "authors": [
+        {
+            "name": "Kasun"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "vlucas/phpdotenv": "^5.6"
+    }
+}
